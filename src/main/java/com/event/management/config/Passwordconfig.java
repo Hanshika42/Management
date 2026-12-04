@@ -1,10 +1,15 @@
 package com.event.management.config;
 
 import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
+import org.springframework.security.crypto.password.PasswordEncoder;
 
-Public class Passwordconfig{
+@Configuration
+public class Passwordconfig {
+
     @Bean
-    public passwordEncoder passwordEncoder(){
-        return new BCyptpasswordEncoder();
+    public PasswordEncoder passwordEncoder() {
+        return new BCryptPasswordEncoder();
     }
 }
